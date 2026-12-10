@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Anu",
+        "age": 22,
+        "marks": 85
+    },
+    {
+        "name": "Ravi",
+        "age": 23,
+        "marks": 90
+    },
+    {
+        "name": "Priya",
+        "age": 21,
+        "marks": 95
+    }
+]
