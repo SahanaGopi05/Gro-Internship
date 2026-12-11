@@ -17,10 +17,8 @@ def test_factorial_negative():
     with pytest.raises(ValueError):
         factorial(-3)
 
-
 def test_stats():
     assert stats([10, 20, 30]) == (10, 30, 20.0)
-
 
 def test_stats_empty():
     with pytest.raises(ValueError):

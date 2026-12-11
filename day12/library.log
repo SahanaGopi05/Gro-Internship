@@ -1,0 +1,18 @@
+INFO - Book added: the book
+ERROR - Book not found!
+ERROR - Book was not borrowed!
+INFO - Book borrowed: the book
+INFO - Book returned: the book
+INFO - Book added: Python
+INFO - Book added: Python
+INFO - Book added: Python
+INFO - Book added: Python
+INFO - Book borrowed: Python
+INFO - Book added: Python
+INFO - Book borrowed: Python
+INFO - Book added: Python
+INFO - Book borrowed: Python
+INFO - Book returned: Python
+INFO - Book added: Python
+INFO - Book added: Python
+INFO - Books loaded successfully.

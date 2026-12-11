@@ -1,0 +1,11 @@
+GET,POST,PUT,DELETE all these are HTTP methods. Http is a communication protocol which allows application to exchange info over the web.
+GET -  helps to retrieve data
+POST - creates new data
+DELEET - deletes or removes a data]
+PUT- updates a existing data
+then moving on to the HTTP status codes
+200 - req succcessful
+404 - resource not found
+500 -  internal server error
+201 - resource created successfully
+400 - bad request
