@@ -1,0 +1,1 @@
+from .calculations import is_prime, factorial, stats
