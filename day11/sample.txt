@@ -1,0 +1,3 @@
+Python is easy to learn.
+Generators produce one value at a time.
+This is Day 11 of my internship.
